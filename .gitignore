@@ -1,0 +1,9 @@
+/.idea/
+/backup/
+/out/
+/target/
+*.iml
+*.class
+*.log
+.DS_Store
+Thumbs.db
